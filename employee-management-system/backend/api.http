@@ -1,0 +1,8 @@
+### Hello API
+
+POST http://localhost:8080/api/hello
+Content-Type: application/json
+
+{
+  "name": "Ronoro"
+}
